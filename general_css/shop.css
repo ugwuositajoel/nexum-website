@@ -1,0 +1,370 @@
+.body{
+    padding-top: 10px;
+  
+}
+
+ 
+
+
+
+
+.d1{
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+background-color: rgb(238, 7, 7);
+margin-left: -10px;
+margin-right: -10px;
+position: fixed;
+margin-top: -10px;
+     flex-shrink: 0px;
+     min-width: 650px;
+     top: 0px;
+     left: 0px;
+     right: 0px;
+     align-items: center;
+}
+
+.h1{
+    display: flex;
+   align-items: center;
+    justify-content: space-between;
+    font-size: large;
+    color: white;
+    margin-left: 10px;
+    flex-shrink: 0px;
+}
+.p1{
+       flex-shrink: 0px;
+    justify-content: space-between;
+    font-size: small;
+    color: white;  
+}
+.p2{
+    display: flex;
+       flex-shrink: 0px;
+    justify-content: space-between;
+    font-size: small;
+    color: white;    
+}
+.search{
+    display: flex;
+      
+    justify-content: space-between;
+    font-size: small;
+    color:red;   
+    border-radius: 50px;
+    align-items: center;
+    height: 30px;
+align-items: center;
+    border: none;
+    
+}
+.support{
+  display: flex;
+       flex-shrink: 0px;
+    justify-content: space-between;
+    font-size: small;
+    color: white;  
+    background-color:rgb(238, 7, 7);   
+    border: none;
+   align-items: center;
+}
+.search::placeholder{
+    margin-left: 10px;
+}
+.Account{
+     display: flex;
+       flex-shrink: 0px;
+    justify-content: space-between;
+    font-size: small;
+    color: white; 
+       background-color:rgb(238, 7, 7);   
+    border: none;
+  align-items: center;
+}
+.english{
+     display: flex;
+       flex-shrink: 0px;
+    justify-content: space-between;
+    font-size: small;
+    color: white; 
+       background-color:rgb(238, 7, 7);   
+    border: none;
+ align-items: center;
+    margin-right: 10px;
+}
+
+.d2{
+   right: 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: red;
+    left: 0px;
+    margin-left: -10px;
+    margin-right: -10px;
+margin-top: 15px;
+
+
+}
+
+.p3{
+    font-family: monospace;
+    color: white;
+    font-size: 1.5em;
+    margin-bottom: 0px;
+    display: flex;
+    justify-content: center;
+}
+.p4{
+   font-family: lucida sans;
+    color: white;
+    font-size: 1em;
+    font-weight: bolder;
+    display: flex;
+    justify-content: center; 
+    margin-top: 0px;
+    color: yellow;
+    margin-bottom: 0px;
+}
+.p44{
+  font-family: lucida sans;
+    color: white;
+    font-size: 2.5em;
+    font-weight: bolder;
+    display: flex;
+    justify-content: center; 
+    margin-top: 0px;
+    color: yellow;  
+    margin-bottom: 0px; 
+}
+.p5{
+  font-family: lucida sans;
+    color: white;
+    font-size: 1em;
+    font-weight: bolder;
+   display: flex;
+    justify-content: center; 
+    margin-top: 0px;
+    color:yellow;
+    margin-top: 0px;
+    margin-left: -180px;
+    margin-top: -30px;
+ 
+}
+.p6{
+   font-family: lucida sans;
+    color: white;
+    font-size: 2em;
+    font-weight: bolder;
+    display: flex;
+    justify-content: center; 
+    margin-top: 0px;
+    color: white;  
+    margin-bottom: 30px;    
+}
+.d3{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    border-color: orangered;
+    margin-top: 25px;
+    border: 30px;
+    flex-shrink: 0;
+    border: 1px solid orange;
+    
+    border-radius: 10px;
+}
+.d33{
+    font-family: arial;
+    color: white;
+    font-size: small;
+    display: flex;
+    justify-content: space-between;
+    background-color: orange;
+    align-items: center;
+    height: 35px;
+    flex-shrink: 0;
+    min-width: 30px;
+  border-radius: 10px;
+}
+.d333{
+  font-family: arial;
+    color: orangered;
+    font-size: small;
+    display: flex;    
+margin-top: 10px;
+justify-content: start;
+ align-items: center;
+    height: 35px;
+  
+    border: 20px;
+    border-color: orange;
+    flex-shrink: 0;
+}
+.d334{
+     font-family: arial;
+    color: white;
+    font-size: small;
+    display: flex;
+  
+ justify-content: space-between;
+    background-color:orange;
+    flex-shrink: 0;
+
+}
+.dd4{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+        background-color:  rgb(238, 7, 7);
+        height: 30px;
+        align-items: center;
+        margin-top: 30px;
+}
+.d4{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+    color: white;
+    font-family: segoe UI;
+    font-style: italic;
+    font-weight: bolder;
+  
+    align-items: center;
+    font-size: 1.3em;
+}
+.d44{
+ display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-left: 15px;
+        color: white;
+    font-family: segoe UI; 
+    align-items: center
+   
+}
+.image1{
+    margin-top: 10px;
+    width: 150px;
+    border-radius: 10px;
+   margin-left: 23px;
+
+}
+
+.d5{
+   display: grid;
+    flex-shrink: 1; 
+    column-gap: 150px;
+  width: 200px;
+ background-color:white;
+    width: 200px;
+    height: 250px;
+    margin-top: 55px;
+    border-radius: 10px;
+   transition: 0.5s ease-in-out;  
+margin-left: 5px;
+  }
+
+
+
+
+  
+
+.p7{
+    font-family: arial;
+    color: orange;
+    font-weight: bold;
+    margin-left: 20px;
+      transition: 0,5s ease-in-out;
+}
+.p8{
+    font-family: arial;
+    color: gray;
+    font-size: small;
+    text-decoration: line-through;
+}
+ .p9{
+     font-family: arial;
+    color: gray;
+    font-size: small; 
+ }   
+ .add{
+    margin-left: 10px;
+    margin-top: 0px;
+    border: none;
+    color: white;
+    background-color: orange;
+    border-radius: 30px;
+    margin-bottom: 5px;
+      transition: 0,5s ease-in-out;
+      width: 180px;
+ }
+
+.d6{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+      transition: 1s ease-in-out; 
+}
+@media(max-width:500px){
+.d6{
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+    transition: 1s ease-in-out;
+ 
+}    
+}
+
+
+
+
+
+.see{
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 250px;
+    border: none;
+    border-radius: 50px;
+    background-color: orange;
+    color: white;
+    margin-top: 50px;
+   display: flex;
+   justify-content: center;
+     transition: 0.5s ease-in-out;
+}
+.d7{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+.d5:hover{
+    box-shadow: 5px 5px 25px orange;
+    margin-top: 45px;
+    transition: 0.5s ease-in-out;
+}
+.add:hover{
+    background-color: orangered;
+      transition: 0.5s ease-in-out;
+}
+.see:hover{
+ width: 150px;
+    cursor: pointer;
+     transition: 0.5s ease-in-out; 
+}
+
